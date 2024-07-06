@@ -2,6 +2,8 @@
 
 XMLPasteは、Claris FileMakerのテーブルやフィールド、スクリプト、スクリプトステップ、レイアウトオブジェクト、カスタム関数、テーマなどに関する情報をUTF-8のXMLテキストとしてペーストできるコマンドラインツールです。
 
+<img src="https://raw.githubusercontent.com/wiki/emic/xmlpaste/xmlpaste-logo.png" alt="CLIでClaris FileMaker Proのクリップボードデータをペースト" width="187" height="256" />
+
 
 ## XMLPasteのダウンロード
 

@@ -7,7 +7,7 @@ XMLPasteは、Claris FileMakerのテーブルやフィールド、スクリプ�
 
 ## XMLPasteのダウンロード
 
-GitHubのリリース機能を利用して配布しています。macOSをご利用の場合には「xmlpaste-1.0.0-macos.zip」を、64bit版のWindowsをご利用の場合には「xmlpaste-1.0.0-windows-x64.zip」を、32bit版のWindowsをご利用の場合には「xmlpaste-1.0.0-windows-x32.zip」をダウンロードしてください。
+GitHubのリリース機能を利用して配布しています。macOSをご利用の場合には「xmlpaste-1.1.0-macos.dmg」を、64bit版のWindowsをご利用の場合には「xmlpaste-1.1.0-windows-x64.zip」をダウンロードしてください。
 
 [GitHub.comからダウンロード](https://github.com/emic/xmlpaste/releases)
 
@@ -27,9 +27,15 @@ XMLPasteは、オープンソースソフトウェアであり、無料でご利
 マルチプラットフォームに対応しているXMLPasteは、macOSとWindowsの両プラットフォームでご利用いただくことができます。コマンドプロンプトやPowerShell (Windows) 、ターミナルアプリケーション (macOS) でクリップボードデータの内容を表示することができます。
 
 
+## 対応バージョン
+* Claris FileMaker Pro 2024
+* Claris FileMaker Pro 2023
+* Claris FileMaker Pro 19.6
+
+
 ## 動作環境
-* OS X Yosemite v10.10.5以降（macOS Mojave 10.14.4で動作確認済み）
-* Windows 7以降（Windows 10で動作確認済み）
+* macOS版 : macOS Monterey 12, macOS Ventura 13 or macOS Sonoma 14
+* Windows版 : Windows 10 Version 22H2 or Windows 11
 
 
 ## 使用手順

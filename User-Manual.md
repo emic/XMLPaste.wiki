@@ -7,7 +7,7 @@ XMLPasteは、Claris FileMakerのテーブルやフィールド、スクリプ�
 
 ## XMLPasteのダウンロード
 
-GitHubのリリース機能を利用して配布しています。macOSをご利用の場合には「xmlpaste-1.1.0-macos.dmg」を、64bit版のWindowsをご利用の場合には「xmlpaste-1.1.0-windows-x64.zip」をダウンロードしてください。
+GitHubのリリース機能を利用して配布しています。macOSをご利用の場合には「xmlpaste-1.2.0-macos.dmg」を、64bit版のWindowsをご利用の場合には「xmlpaste-1.2.0-windows-x64.zip」をダウンロードしてください。
 
 [GitHub.comからダウンロード](https://github.com/emic/xmlpaste/releases)
 
@@ -28,14 +28,13 @@ XMLPasteは、オープンソースソフトウェアであり、無料でご利
 
 
 ## 対応バージョン
+* Claris FileMaker Pro 2025
 * Claris FileMaker Pro 2024
-* Claris FileMaker Pro 2023
-* Claris FileMaker Pro 19.6
 
 
 ## 動作環境
-* macOS版 : macOS Monterey 12, macOS Ventura 13 or macOS Sonoma 14
-* Windows版 : Windows 10 Version 22H2 or Windows 11
+* macOS版 : macOS Sonoma 14, macOS Sequoia 15 or macOS Tahoe 26
+* Windows版 : Windows 11 Version 23H2 or later
 
 
 ## 使用手順
@@ -65,6 +64,10 @@ XMLPasteは、オープンソースソフトウェアであり、無料でご利
 
 
 ## 主な更新履歴
+### バージョン1.2.0（リリース日：2025年12月4日）
+- Claris FileMaker Pro 2025（バージョン22.0.4）に対応しました。
+- macOS Tahoe 26およびmacOS Sequoia 15に対応しました。
+
 ### バージョン1.1.0（リリース日：2024年8月6日）
 - Claris FileMaker Pro 2024のテーマに対応し、Windows版FileMaker Pro 2024でコピーしたテーマをペーストできるようになりました。
 - macOS版がIntel プロセッサとApple シリコン両対応のユニバーサルバイナリとしてビルドされるようになり、Apple Silicon搭載Macに正式対応しました。
